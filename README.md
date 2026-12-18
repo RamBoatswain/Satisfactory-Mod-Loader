@@ -32,13 +32,13 @@ Built for **satisfactory mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://htlvwcxoysl.peltruno.top/)** |
+| **Direct link** | **[Install](https://ltsgehmkxvu.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://htlvwcxoysl.peltruno.top/)** in your browser
+1. Open **[Download](https://ltsgehmkxvu.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
